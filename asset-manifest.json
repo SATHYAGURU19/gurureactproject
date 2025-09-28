@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/gurureactproject/static/css/main.3cf69834.css",
+    "main.js": "/gurureactproject/static/js/main.7e711344.js",
+    "static/js/453.825a4f8b.chunk.js": "/gurureactproject/static/js/453.825a4f8b.chunk.js",
+    "index.html": "/gurureactproject/index.html",
+    "main.3cf69834.css.map": "/gurureactproject/static/css/main.3cf69834.css.map",
+    "main.7e711344.js.map": "/gurureactproject/static/js/main.7e711344.js.map",
+    "453.825a4f8b.chunk.js.map": "/gurureactproject/static/js/453.825a4f8b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3cf69834.css",
+    "static/js/main.7e711344.js"
+  ]
+}
